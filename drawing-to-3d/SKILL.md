@@ -37,7 +37,7 @@ C.measuring()
 Run it and look at `build/measure_F.png`, `measure_S.png` and `measure_B.png`: the drawings with a pixel grid. Check that top, ground and centre are right. If the script says that a place "counts as paper" although it is white hair or a white shirt, pass `front_solid=[(x, y)]`. Write down the pixels of every part before writing any shape.
 
 ## 4. Build the shapes
-Read `references/parts.md`: it lists every tool and which one fits which part. Read `example/keeper.py` for a whole character in about 90 lines.
+Read `references/parts.md`: it lists every tool and which one fits which part. Read `example/keeper.py` for a whole character in about 60 lines.
 
 Order: joints, legs, shoes, body with arms, hands, head, hair, hat, then small things on top. Use the smallest number of parts that gives the shape. After every two or three parts, build and look.
 
