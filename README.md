@@ -17,6 +17,7 @@ It builds the shape in code, paints it with your drawing, puts bones inside and 
 
 <p align="center">
   <a href="#what-comes-out">Example</a> ·
+  <a href="#where-it-started-the-soldier">The soldier</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#set-it-up-once">Setup</a> ·
   <a href="#make-your-first-character">First character</a> ·
@@ -37,6 +38,37 @@ You get:
 - `character.glb` for games and websites
 - `character.blend` for Blender, with bones inside
 - a small page where you can walk him around, push him and throw balls at him
+
+## Where it started: the soldier
+
+I built this soldier first, step by step, and turned the same steps into the skill afterwards. Nothing was downloaded for him either: no model, no texture, no recorded animation.
+
+**The first version against the last one.** Both get exactly the same inputs at the same moment.
+
+<p align="center"><a href="videos/soldier-first-against-last.mp4"><img src="images/soldier/first-against-last.webp" alt="Left: the first version falls on his face. Right: the last version walks, runs and catches himself" width="100%"></a></p>
+
+The first one could hardly take a step without falling on his face. The last one walks, runs, catches himself after a push, and gets up when the push was too hard.
+
+<table>
+  <tr>
+    <td width="50%"><a href="images/soldier/drawing-next-to-3d.jpg"><img src="images/soldier/drawing-next-to-3d.jpg" alt="The drawing on the left, the 3D model on the right" width="100%"></a></td>
+    <td width="50%"><a href="videos/soldier-getting-up.mp4"><img src="images/soldier/getting-up.webp" alt="He falls and gets up with hands and knee" width="100%"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><b>The drawing and the 3D model</b></td>
+    <td align="center"><b>He falls and gets up again</b></td>
+  </tr>
+</table>
+
+**From the first grey shape to the finished soldier**
+
+<p align="center"><img src="images/soldier/stages.jpg" alt="First grey shape, first colours, finished soldier" width="100%"></p>
+
+<p align="center"><img src="images/soldier/four-sides.jpg" alt="The soldier from four sides" width="100%"></p>
+
+Full clips: [first against last](videos/soldier-first-against-last.mp4) · [getting up](videos/soldier-getting-up.mp4) · [the lighthouse keeper](videos/lighthouse-keeper.mp4)
+
+The soldier is here to look at only. He is not part of the download, the lighthouse keeper is.
 
 ## How it works
 
