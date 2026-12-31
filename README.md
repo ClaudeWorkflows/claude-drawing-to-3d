@@ -11,8 +11,8 @@
 <h1 align="center">Drawing to 3D, made by Claude</h1>
 
 <p align="center">
-Give Claude three drawings of your character: front, side and back.<br>
-It builds the shape in code, paints it with your drawing, puts bones inside and lets it walk.
+Give Claude three 2D references of your character: front, side and back.<br>
+It builds the shape in code, paints it with your references, puts bones inside and lets it walk.
 </p>
 
 <p align="center">
@@ -29,9 +29,9 @@ It builds the shape in code, paints it with your drawing, puts bones inside and 
 
 <p align="center"><img src="images/walk.gif" alt="An old lighthouse keeper walks, is pushed over and gets up again" width="560"></p>
 
-This lighthouse keeper started as three flat drawings. No 3D model and no texture was downloaded. He is in the [example folder](drawing-to-3d/example), so you can build him yourself.
+This lighthouse keeper started as three flat 2D references. No 3D model and no texture was downloaded. He is in the [example folder](drawing-to-3d/example), so you can build him yourself.
 
-<p align="center"><img src="images/steps.png" alt="The drawing, the shape, the painted model and the walking character" width="100%"></p>
+<p align="center"><img src="images/steps.png" alt="The 2D reference, the shape, the painted model and the walking character" width="100%"></p>
 
 You get:
 
@@ -41,7 +41,7 @@ You get:
 
 ## Where it started: the soldier
 
-I built this soldier first, step by step, and turned the same steps into the skill afterwards. Nothing was downloaded for him either: no model, no texture, no recorded animation.
+I built this soldier first, step by step, and turned the same steps into the skill afterwards. Nothing was downloaded for him either: no model, no texture, no recorded animation. His 2D references came from ChatGPT, and [the three prompts](PROMPTS.md#the-soldier-from-the-video) are here to copy.
 
 **The first version against the last one.** Both get exactly the same inputs at the same moment.
 
@@ -51,11 +51,11 @@ The first one could hardly take a step without falling on his face. The last one
 
 <table>
   <tr>
-    <td width="50%"><a href="images/soldier/drawing-next-to-3d.jpg"><img src="images/soldier/drawing-next-to-3d.jpg" alt="The drawing on the left, the 3D model on the right" width="100%"></a></td>
+    <td width="50%"><a href="images/soldier/drawing-next-to-3d.jpg"><img src="images/soldier/drawing-next-to-3d.jpg" alt="The 2D reference on the left, the 3D model on the right" width="100%"></a></td>
     <td width="50%"><a href="videos/soldier-getting-up.mp4"><img src="images/soldier/getting-up.webp" alt="He falls and gets up with hands and knee" width="100%"></a></td>
   </tr>
   <tr>
-    <td align="center"><b>The drawing and the 3D model</b></td>
+    <td align="center"><b>The 2D reference and the 3D model</b></td>
     <td align="center"><b>He falls and gets up again</b></td>
   </tr>
 </table>
@@ -72,9 +72,9 @@ The soldier is here to look at only. He is not part of the download, the lightho
 
 ## How it works
 
-<p align="center"><img src="images/how-it-works.png" alt="Three drawings, the shape, the paint, he walks, push him" width="100%"></p>
+<p align="center"><img src="images/how-it-works.png" alt="Three 2D references, the shape, the paint, he walks, push him" width="100%"></p>
 
-**The step that makes the difference:** Claude reads the size of every part from your drawings, then lays the finished outline over the drawing and measures how much of it is the same. The lighthouse keeper reached about 95 percent from the front, the side and the back.
+**The step that makes the difference:** Claude reads the size of every part from your 2D references, then lays the finished outline over them and measures how much of it is the same. The lighthouse keeper reached about 95 percent from the front, the side and the back.
 
 ## Set it up once
 
@@ -92,19 +92,19 @@ Install the skill in the drawing-to-3d folder for me, and check what my computer
 
 ## Make your first character
 
-Put your three drawings into the folder, pick **Claude Opus 5.6**, start a new chat, and write:
+Put your three 2D references into the folder, pick **Claude Opus 5.6**, start a new chat, and write:
 
 ```
-Use the drawing-to-3d skill. Turn my three drawings into a 3D character and let me push him around in the browser.
+Use the drawing-to-3d skill. Turn my three pictures into a 3D character and let me push him around in the browser.
 ```
 
-No drawings yet? [PROMPTS.md](PROMPTS.md) has prompts for making them.
+No 2D references yet? Make them with ChatGPT. [PROMPTS.md](PROMPTS.md) has the prompts, also the three I used for the soldier.
 
 ## Get a better result
 
 | Do this | Why |
 |---|---|
-| Draw the arms a little away from the body | Claude can see where the sleeve ends and the coat begins |
+| Keep the arms a little away from the body | Claude can see where the sleeve ends and the coat begins |
 | Use a plain light background and no shadow | The outline is measured from it |
 | Start with a stout, simple character | Big clear shapes work best, loose hair and long capes are hard |
 | Say what looks wrong in normal words | "His hands are too small" is enough |
@@ -120,7 +120,7 @@ No drawings yet? [PROMPTS.md](PROMPTS.md) has prompts for making them.
 
 **Can it make animals?** The shape and the paint yes, the walking part only knows two legs.
 
-**Can I use the character in my game?** The code is under the MIT licence. The character belongs to whoever made the drawings, so use your own.
+**Can I use the character in my game?** The code is under the MIT licence. The character belongs to whoever made the pictures, so use your own.
 
 </details>
 
