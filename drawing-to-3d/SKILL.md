@@ -20,6 +20,8 @@ Below, `python` means `.venv/bin/python`.
 ## 2. Get three good drawings
 Needed: front, side, back, the same character standing in the same pose, arms a little away from the body, whole figure visible, plain light background. If the person has only one picture or only an idea, give them the prompts in `references/drawing-prompts.md`, ready to paste.
 
+**One wide character sheet is fine too** (several views of the character side by side in one picture). Cut the exact front, the exact side and the back out of it yourself and save them as `front.png`, `side.png` and `back.png`; the person does not have to do this. Leave out the three-quarter view. Cut only left and right, in the empty space between two figures, and keep the full height of the sheet, so that all three stay the same size. Look at the three pictures before you go on: nothing of a neighbour inside, no hand or strap cut off, and which way the side view looks (that is `side_faces` in the next step). Use these three together, even if there is another, larger front picture in a different pose; that one and a sheet of the head are good for reading details.
+
 Say so before you start if something will be hard: hair in loose strands, wide skirts or capes, wings, more than two legs (the walking part is made for two legs), arms pressed to the body.
 
 A character that belongs to somebody else can cause trouble once it is published. Tell the person once, then let them decide.
